@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  telegram-bot:
+    build: .
+    container_name: all-seeing-telegram-bot
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./config.ini:/app/config.ini
+      - ./messages.db:/app/messages.db
+      - ./users.db:/app/users.db
+    restart: always

@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+.git
+.gitignore
+*.db
+messages.db
+users.db
+self-destruct-saver-main/
+.env
+*.session
+*.session-journal
